@@ -1,0 +1,1415 @@
+{
+  "date": "2026-12-18",
+  "source": "6868817518876de8fd170c6a8354daca273b6191",
+  "scope": "complete tree inventory; partial static review",
+  "files": [
+    {
+      "path": ".env.example",
+      "sha": "1d61adbb605e46cbfcba76ee4ccb88859bab1680",
+      "size": 1038,
+      "review": "static review",
+      "symbols": [
+        "# SPDX-License-Identifier: Apache-2.0",
+        "# Copy this file to .env, then configure the models available to your account.",
+        "# See docs/SETUP.md for authentication and benchmark-specific requirements.",
+        "# Values already set in the shell take precedence over this file.",
+        "# Vertex AI project and region. The region defaults to global.",
+        "# Executor: OpenCode provider/model syntax. Judge: bare model ID.",
+        "# Optional; an empty improver setting uses the executor model.",
+        "# Optional output root; an empty value keeps the default runs/ location.",
+        "# Optional Codex Responses API settings. harness2-bridge prints these values;",
+        "# see docs/SETUP.md#codex-executor for that workflow or another endpoint.",
+        "# Optional JobBench judge endpoint override and its access key."
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "sha": "9e8be10a1e8171adc6f2d15359d8ec19cdb64cb7",
+      "size": 383,
+      "review": "static review",
+      "symbols": [
+        "# Local model settings and credentials; .env.example is not matched.",
+        "# Python environments and build outputs.",
+        "# Run outputs (the HARNESS2_RUNS_DIR default).",
+        "# Checkouts, runtimes and data downloaded by harness2-setup."
+      ]
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "b16bd944285bc0e5c8f354249f8b61017c8783ff",
+      "size": 1129,
+      "review": "static review",
+      "symbols": [
+        "# How to contribute",
+        "## Before you begin",
+        "### Sign our Contributor License Agreement",
+        "### Review our community guidelines",
+        "## Contribution process",
+        "### Code reviews"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "size": 11358,
+      "review": "static review",
+      "symbols": []
+    },
+    {
+      "path": "MANIFEST.in",
+      "sha": "e7cc8b27fe7a1f48dd9c9c66d43f27eddd6943b3",
+      "size": 265,
+      "review": "static review",
+      "symbols": []
+    },
+    {
+      "path": "README.md",
+      "sha": "a5e91206948cd3d5bbed30c2a951923020e780d2",
+      "size": 9374,
+      "review": "static review",
+      "symbols": [
+        "## Video overview",
+        "## Contents",
+        "## Harness components",
+        "## Install",
+        "# Edit .env with your Vertex AI project and model IDs.",
+        "## Run a benchmark",
+        "## Experiments",
+        "## Web access",
+        "## Results and resume",
+        "## Citation",
+        "## Contributing",
+        "## License",
+        "## Disclaimer"
+      ]
+    },
+    {
+      "path": "assets/Harness2-wordmark.png",
+      "sha": "f2e7b32e75c98a4cadc519a1e25710527677ff66",
+      "size": 499744,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/components.png",
+      "sha": "aed42ec94a60d74555ab4eb93c442ebb8be6e4c1",
+      "size": 217954,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/harness2-setup.gif",
+      "sha": "1e82df991c75083f5a7135efd4902b11b5cf2f54",
+      "size": 137560,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/harness2-video.mp4",
+      "sha": "32e4f3da2cdf6357da1be6d77d8dfb74e1e9d34d",
+      "size": 2989993,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/harness2_pipeline.png",
+      "sha": "64fac99cc9392ccac4c5b24fe6e937f3a509da54",
+      "size": 390625,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/harness2_recursion_modes.png",
+      "sha": "91f55033bde219bdca0203ed774c655d85bfc3e4",
+      "size": 355713,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/logo.png",
+      "sha": "80dce74034a0c8e86dd892a30304569a59d82e75",
+      "size": 2455503,
+      "review": "inventory only"
+    },
+    {
+      "path": "dependencies/ASSETS.json",
+      "sha": "9eca93a8353773361f12fc633847c2fe5ac40686",
+      "size": 5856,
+      "review": "static review"
+    },
+    {
+      "path": "dependencies/PINNED.md",
+      "sha": "bd62a57c55dbdd57b071457b6e4c41ad75076278",
+      "size": 2258,
+      "review": "static review"
+    },
+    {
+      "path": "dependencies/README.md",
+      "sha": "85346f2219d9652b3ff3dbc1d683d8c1a734341c",
+      "size": 1377,
+      "review": "static review",
+      "symbols": [
+        "# Third-party code and data"
+      ]
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha": "18ca85f02a817aaf891a19b999cbe2d9b322f003",
+      "size": 5894,
+      "review": "static review",
+      "symbols": [
+        "# Benchmark guides",
+        "## LAB",
+        "## JobBench",
+        "## WorkBuddy-Bench"
+      ]
+    },
+    {
+      "path": "docs/EXPERIMENTS.md",
+      "sha": "bd52e1506037d172a03c128427881d5342bbace7",
+      "size": 5414,
+      "review": "static review",
+      "symbols": [
+        "# Experiment guide",
+        "## Recursion modes",
+        "## Task selection and cost",
+        "## Reproducibility",
+        "### Task partitions",
+        "## Baseline evaluation",
+        "## Web access",
+        "## Results and resume"
+      ]
+    },
+    {
+      "path": "docs/SETUP.md",
+      "sha": "43e502f55ec68acffb065544260b3a3f20578b02",
+      "size": 7057,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/__init__.py",
+      "sha": "e2bf767dbe010e23fd18e416ea21f438b1a1fc93",
+      "size": 639,
+      "review": "static review",
+      "symbols": [
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License."
+      ]
+    },
+    {
+      "path": "harness2/benchmarks/__init__.py",
+      "sha": "828e61ff724e26221ad6691622367de1c269b45e",
+      "size": 632,
+      "review": "static review",
+      "symbols": [
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License."
+      ]
+    },
+    {
+      "path": "harness2/benchmarks/jb_opencode_runner.py",
+      "sha": "fd2eaf89c8c1d9075d8ef5c772352be9422eccec",
+      "size": 13196,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/benchmarks/jobbench.py",
+      "sha": "5647a367611369f8ababf085156cd294b79ee90f",
+      "size": 52082,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/benchmarks/lab.py",
+      "sha": "86099e977ccc86264eb00d21b7a41a7c943eb1f7",
+      "size": 46045,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/benchmarks/tasks.py",
+      "sha": "6fff81cdd53906703a6c88bb3f78f4e4c5ff235a",
+      "size": 3901,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/benchmarks/wb_render.py",
+      "sha": "3c5bee619d4dd1c42738ff4c8663aa1a211088d2",
+      "size": 20690,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/benchmarks/workbuddy.py",
+      "sha": "c420ed2f180abfdbbbecd015b0c0d10002b8d3aa",
+      "size": 41933,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/cli/__init__.py",
+      "sha": "3c22791bce99b5be50410877a25d0be02709a896",
+      "size": 631,
+      "review": "static review",
+      "symbols": [
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License."
+      ]
+    },
+    {
+      "path": "harness2/cli/_common.py",
+      "sha": "06d413073885de370ab8936e13824a315d69e4f6",
+      "size": 5520,
+      "review": "static review",
+      "symbols": [
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "class HelpFormatter(argparse.ArgumentDefaultsHelpFormatter, argparse.RawDescriptionHelpFormatter):",
+        "def make_adapter(",
+        "def runs_root_for(adapter: BenchmarkAdapter) -> Path:",
+        "def library_root_for(adapter: BenchmarkAdapter, k: int, *, seed: int | None, tag: str = \"\") -> Path:",
+        "def summary_namespace(adapter: BenchmarkAdapter, k: int, *, seed: int | None, tag: str = \"\") -> str:",
+        "def add_cell_args(p: argparse._ActionsContainer) -> None:",
+        "def add_modes_arg(p: argparse._ActionsContainer) -> None:",
+        "def add_run_identity_args(p: argparse._ActionsContainer) -> None:",
+        "def parse_modes(raw: str) -> tuple[str, ...]:",
+        "def mode_label(token: str) -> str:"
+      ]
+    },
+    {
+      "path": "harness2/cli/bridge.py",
+      "sha": "3e340bf89e74a3dbf79dca3756c6133294733832",
+      "size": 3728,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/cli/check.py",
+      "sha": "638eaab5c60e46a0ea5c3fe3b02a4e649c9df65b",
+      "size": 1745,
+      "review": "static review",
+      "symbols": [
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "def main(argv=None):"
+      ]
+    },
+    {
+      "path": "harness2/cli/demo.py",
+      "sha": "2d957dba34890d76f5cf41cf5e31e4ebe79b6771",
+      "size": 2141,
+      "review": "static review",
+      "symbols": [
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "def main(argv=None) -> int:"
+      ]
+    },
+    {
+      "path": "harness2/cli/judge.py",
+      "sha": "fe1887727ea746f7e52ffd5987c37c122ec4d7ea",
+      "size": 8438,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "def _load_rows(path: Path) -> list[J.Scored]:",
+        "def _merge(old: list[J.Scored], new: list[J.Scored]) -> list[J.Scored]:",
+        "def _selection_record(sel: dict) -> dict:",
+        "def collect_selections(ns_dir: Path, modes: tuple[str, ...]) -> list[dict]:",
+        "def judge_bases(adapter, ns_dir: Path) -> int:",
+        "def main(argv: list[str] | None = None) -> int:"
+      ]
+    },
+    {
+      "path": "harness2/cli/report.py",
+      "sha": "8f80fc56efd3a3337184fc8d7e10d62f6665b1e5",
+      "size": 4428,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "def _spend_and_fallbacks(ns_dir: Path, modes: tuple[str, ...], k: int) -> tuple[dict, dict]:",
+        "def main(argv: list[str] | None = None) -> int:"
+      ]
+    },
+    {
+      "path": "harness2/cli/run_sweep.py",
+      "sha": "0876f4e68f3b92a4cf9d6838223c00e2ef960d27",
+      "size": 9359,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/cli/setup.py",
+      "sha": "6c9afc352d7fa7ea36732bc5856042398eb6421c",
+      "size": 4361,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "def main(argv=None):"
+      ]
+    },
+    {
+      "path": "harness2/config.py",
+      "sha": "3228888f7d73d81a576997bcc1ca28ef06869d7e",
+      "size": 8514,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/__init__.py",
+      "sha": "d59d80d5c6ccb02d7d224fce5435fe4d928125c8",
+      "size": 802,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License."
+      ]
+    },
+    {
+      "path": "harness2/core/context.py",
+      "sha": "72f2868b06c13e30c031cb91c0f04dcd80293ec9",
+      "size": 21597,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/judge.py",
+      "sha": "37ad093845489df7f7685b5a97faf076ef1aab9b",
+      "size": 5545,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/ledger.py",
+      "sha": "319a6697758d05294dab9f42e8f8700759d7e6f6",
+      "size": 4536,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/library.py",
+      "sha": "39e50684b4044e483a3c16a447958044d4b5e6de",
+      "size": 8449,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/prompts.py",
+      "sha": "9ccacf23b64ac15b06a1939f26224960f56d757c",
+      "size": 66499,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/proposer.py",
+      "sha": "0652863b345f163eadc60c3ec79c5284f551b516",
+      "size": 18500,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/recursion.py",
+      "sha": "0afe2140db2d5d1df4597a86832526d4ad680e90",
+      "size": 19376,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/report.py",
+      "sha": "b7ecf6e42a1061218b0eb8cde9c441c136e28e72",
+      "size": 6183,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/runmark.py",
+      "sha": "afa1287ba597631ac4a7bb99e985ed19d18c04b4",
+      "size": 6321,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/schedule.py",
+      "sha": "293767e9e3c1d6bd81fd59a66988c9025bf3c2d8",
+      "size": 33567,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/selection.py",
+      "sha": "2cf04f50e35fd82d7abaea279a83b4a7eb4c2193",
+      "size": 18262,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/spec.py",
+      "sha": "e58d14852490b2d4ae3aa6da1c1c796e3e961b48",
+      "size": 9720,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/tree.py",
+      "sha": "c9bf1341226aac448f6ec82038cb6d3896799412",
+      "size": 16265,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/demo.py",
+      "sha": "befb05a4c5d5d5a8e8dd16143ea0759ca1fc3ff6",
+      "size": 6978,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/install.py",
+      "sha": "e126bc42402164f3886e3d1a13c3a03ac3e6bc20",
+      "size": 12499,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/preflight.py",
+      "sha": "93651cde7318f60a401a05e88ce53a1405caac6f",
+      "size": 6533,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/substrate/__init__.py",
+      "sha": "3fa7f651352570390e081742a555549f74c40c9b",
+      "size": 1155,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License."
+      ]
+    },
+    {
+      "path": "harness2/substrate/base.py",
+      "sha": "19ef1dac7c07e1788e1a99fbdd1e7b833da44a41",
+      "size": 2891,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/substrate/codex.py",
+      "sha": "e7b58f9cdb2a570927c114ff825f818584e612da",
+      "size": 18094,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/substrate/opencode.py",
+      "sha": "02a02c6a3c507d9ab86994e860500934949dfd68",
+      "size": 15605,
+      "review": "static review"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "d5892bea7cfd1d2a6d509b057a9cb6a66d6901ae",
+      "size": 1195,
+      "review": "static review",
+      "symbols": [
+        "[project]",
+        "[project.optional-dependencies]",
+        "[project.scripts]",
+        "harness2 = \"harness2.cli.run_sweep:main\"",
+        "harness2-judge = \"harness2.cli.judge:main\"",
+        "harness2-report = \"harness2.cli.report:main\"",
+        "harness2-setup = \"harness2.cli.setup:main\"",
+        "harness2-check = \"harness2.cli.check:main\"",
+        "harness2-demo = \"harness2.cli.demo:main\"",
+        "harness2-bridge = \"harness2.cli.bridge:main\""
+      ]
+    },
+    {
+      "path": "scripts/check_provenance.py",
+      "sha": "84dd8a3647f4847f73df68e9e7668560cb9507ba",
+      "size": 1463,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "def main():"
+      ]
+    },
+    {
+      "path": "scripts/check_setup.py",
+      "sha": "a6d231f437a5271c2ffa5a8c7787c12101131939",
+      "size": 749,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License."
+      ]
+    },
+    {
+      "path": "scripts/render_readme_typing.py",
+      "sha": "d01d722d7df9f0a599700038a78d00a1228c4fd8",
+      "size": 5712,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "def find_font(requested):",
+        "def render_frame(font_path, command, length, cursor=True):",
+        "def main():",
+        "    def add(command, length, duration, cursor=True):"
+      ]
+    },
+    {
+      "path": "scripts/run_jobbench.sh",
+      "sha": "1ad4601a90984a8981853abeaa7a685ae0c1a1ad",
+      "size": 1780,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "# Run JobBench end to end: check, adapt, judge, report.",
+        "#   bash scripts/run_jobbench.sh                                          # every task",
+        "#   bash scripts/run_jobbench.sh --only-domains biostatisticians --max-tasks 1",
+        "# Settings: SUBSTRATE=oc|cx  K=1  MODE=parallel|sequential",
+        "# Extra arguments go to the adaptation command; --dry-run stops after it.",
+        "# Keep refinement, judging and reporting in the same seeded namespace."
+      ]
+    },
+    {
+      "path": "scripts/run_lab.sh",
+      "sha": "a16eba9dde999fdde6fe78bbf189e47558009660",
+      "size": 1772,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "# Run LAB end to end: check, adapt, judge, report.",
+        "#   bash scripts/run_lab.sh                                          # every task",
+        "#   bash scripts/run_lab.sh --only-domains antitrust-competition --max-tasks 1",
+        "# Settings: SUBSTRATE=oc|cx  K=1  MODE=parallel|sequential",
+        "# Extra arguments go to the adaptation command; --dry-run stops after it.",
+        "# Keep refinement, judging and reporting in the same seeded namespace."
+      ]
+    },
+    {
+      "path": "scripts/run_workbuddy.sh",
+      "sha": "2efb72f94dcfd92271d59074811613995d996b7f",
+      "size": 1867,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "# Run WorkBuddy-Bench end to end: check, adapt, judge, report.",
+        "#   bash scripts/run_workbuddy.sh                                          # every task",
+        "#   bash scripts/run_workbuddy.sh --only-domains doc-ops --max-tasks 1",
+        "# Settings: SUBSTRATE=oc|cx  SUBSET=office|web|code  K=1  MODE=parallel|sequential",
+        "# Extra arguments go to the adaptation command; --dry-run stops after it.",
+        "# Keep refinement, judging and reporting in the same seeded namespace."
+      ]
+    },
+    {
+      "path": "scripts/setup_benchmark.py",
+      "sha": "871d1cb9bb960319a85c028f1cde162f2fd13d73",
+      "size": 749,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License."
+      ]
+    },
+    {
+      "path": "scripts/split_tasks.py",
+      "sha": "8a778e7c3060ab18d8071fc62705b91b58332339",
+      "size": 2596,
+      "review": "static review",
+      "symbols": [
+        "# Copyright 2026 Google LLC",
+        "# Licensed under the Apache License, Version 2.0 (the \"License\");",
+        "# you may not use this file except in compliance with the License.",
+        "# You may obtain a copy of the License at",
+        "#     https://www.apache.org/licenses/LICENSE-2.0",
+        "# Unless required by applicable law or agreed to in writing, software",
+        "# distributed under the License is distributed on an \"AS IS\" BASIS,",
+        "# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+        "# See the License for the specific language governing permissions and",
+        "# limitations under the License.",
+        "def main(argv=None) -> int:"
+      ]
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/.gitattributes",
+      "sha": "5ce042472124402beb14f0ff9a31fa851d22dcda",
+      "size": 89,
+      "review": "static review",
+      "symbols": [
+        "# Exact upstream source snapshots retain their original whitespace."
+      ]
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/LICENSE",
+      "sha": "e04042669602230e08975f78d470c4f72ce2d027",
+      "size": 1066,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/PROVENANCE.json",
+      "sha": "6bb130774ddbd75230f808831d86882ca90014c2",
+      "size": 1001,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/evaluation/judge.py.txt",
+      "sha": "ffad89de4f0373c1681c9cd48e70a060a7ca0bc9",
+      "size": 10042,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/evaluation/prompts/rubric_criterion.txt",
+      "sha": "9e6a77b950e1253768f4d8483f252c4e7dd5d662",
+      "size": 531,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/evaluation/run_eval.py.txt",
+      "sha": "6db35dd41cf7f1e03b00bcd2d3e29f7daa1b0235",
+      "size": 11243,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/evaluation/scoring.py.txt",
+      "sha": "4eb974309aef9df3b69f25bf2582e04877fd622c",
+      "size": 14895,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/job-bench-eval/.gitattributes",
+      "sha": "5ce042472124402beb14f0ff9a31fa851d22dcda",
+      "size": 89,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/job-bench-eval/PROVENANCE.json",
+      "sha": "60eb459a82a14e808dddb5073487868f590249fa",
+      "size": 528,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/job-bench-eval/judge.py.txt",
+      "sha": "84129691e22b6d0dff0d78c887b8315f4fb65218",
+      "size": 32186,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_baseline_judge.py",
+      "sha": "2a1d640c5b6ffe6d0f2eb44901eba3d9a792f70a",
+      "size": 5796,
+      "review": "static review",
+      "test_cases": [
+        "def test_missing_or_nonpositive_criteria_are_ungraded",
+        "def test_positive_criteria_preserve_zero_partial_and_full_scores",
+        "def test_selected_run_uses_the_same_criteria_contract",
+        "def test_absent_grade_fields_do_not_count_as_a_completed_grade",
+        "def test_missing_numerator_is_ungraded_for_baseline_and_selected_runs"
+      ]
+    },
+    {
+      "path": "tests/test_env_example.py",
+      "sha": "c3aabe72f148dcbe8ee7a7907a47e6e74536181a",
+      "size": 3376,
+      "review": "static review",
+      "test_cases": [
+        "def test_documented_copy_loads_an_unconfigured_example",
+        "def test_existing_file_loading_preserves_shell_precedence"
+      ]
+    },
+    {
+      "path": "tests/test_jobbench_killed_rollout.py",
+      "sha": "d83d1b0f30dde65f4ffb89f18982c1953f5895bd",
+      "size": 6264,
+      "review": "static review",
+      "test_cases": [
+        "def test_rollout_stopped_at_the_time_limit_says_so",
+        "def test_note_survives_an_unterminated_last_event",
+        "def test_crashed_rollout_says_so",
+        "def test_retried_attempt_keeps_its_own_note",
+        "def test_signal_wording",
+        "def test_clean_rollout_is_left_alone"
+      ]
+    },
+    {
+      "path": "tests/test_jobbench_rollout_isolation.py",
+      "sha": "e52132adbd23f42e49ec3fb20cb350d2e61f5e80",
+      "size": 6719,
+      "review": "static review",
+      "test_cases": [
+        "def test_later_rollout_cannot_see_earlier_installs_or_temp_files",
+        "def test_retry_starts_from_a_clean_sandbox",
+        "def test_temp_dir_leaves_room_for_unix_socket_paths",
+        "def test_installed_commands_stay_on_path",
+        "def test_fence_blocks_other_rollouts_but_keeps_own_dirs_and_tmp"
+      ]
+    },
+    {
+      "path": "tests/test_jobbench_worker_failure.py",
+      "sha": "cab2f19978075d87e10fd61f29584dd8e58c29dc",
+      "size": 8272,
+      "review": "static review",
+      "test_cases": [
+        "def test_worker_exception_is_ungraded_and_quarantined",
+        "def test_partial_worker_failure_does_not_lower_a_mixed_score",
+        "def test_valid_zero_control_is_graded",
+        "def test_valid_full_credit_control_is_graded",
+        "def test_existing_transport_failure_control_stays_ungraded"
+      ]
+    },
+    {
+      "path": "tests/test_lab_judge_patch.py",
+      "sha": "217d45d183ce00615fd22e48fff261dd8ce9ea48",
+      "size": 8293,
+      "review": "static review",
+      "test_cases": [
+        "def test_conflicting_fenced_verdicts_retry_before_writing_a_score",
+        "def test_ambiguity_exhaustion_never_writes_a_score",
+        "def test_agreeing_repeated_fences_are_a_valid_grade",
+        "def test_fail_verdict_controls",
+        "def test_existing_unfenced_ambiguity_guard_remains_active"
+      ]
+    },
+    {
+      "path": "tests/test_lab_nested_deliverables.py",
+      "sha": "698bcd233200182c9548c07f9d15d8105d4b89f6",
+      "size": 8323,
+      "review": "static review",
+      "test_cases": [
+        "def test_basename_request_reads_nested_artifact",
+        "def test_declared_relative_path_keeps_its_identity",
+        "def test_distinct_nested_files_with_the_same_basename",
+        "def test_root_file_control",
+        "def test_no_deliverable_list_control"
+      ]
+    },
+    {
+      "path": "tests/test_proposer_failures.py",
+      "sha": "6bce97ab43eef3987f994ea6eb6f3c945826a508",
+      "size": 12681,
+      "review": "static review",
+      "test_cases": [
+        "def test_outage_is_partial_then_healthy_rerun_succeeds_and_skips",
+        "def test_one_failed_stage_only_fails_its_mode",
+        "def test_rejected_edits_keep_successful_fallback_and_resume",
+        "def test_rejected_edit_then_outage_preserves_both_attempts_and_costs",
+        "def test_legacy_ok_summary_without_discriminator_still_skips"
+      ]
+    },
+    {
+      "path": "tests/test_proposer_session_errors.py",
+      "sha": "7eef53d9bf6420adfa9f011b3729d30b6fe94a00",
+      "size": 3988,
+      "review": "static review",
+      "test_cases": [
+        "def test_session_error_rejects_partial_output_and_preserves_cost",
+        "def test_successful_file_and_stdout_answers_remain_usable"
+      ]
+    },
+    {
+      "path": "tests/test_requested_mode_resume.py",
+      "sha": "a23673ac31adb79ad19c4dbfcfc05b7c12729ff4",
+      "size": 2814,
+      "review": "static review",
+      "test_cases": [
+        "def test_valid_parallel_mode_resumes_when_sequential_selection_failed"
+      ]
+    },
+    {
+      "path": "tests/test_runner_seed.py",
+      "sha": "a2534fbaafb265e834a43181277f80150727a62a",
+      "size": 5880,
+      "review": "static review",
+      "test_cases": [
+        "def test_seed_reaches_every_stage_for_each_runner",
+        "def test_seedless_workflow_keeps_its_existing_arguments",
+        "def test_actual_judge_and_report_consume_the_seeded_summary"
+      ]
+    },
+    {
+      "path": "tests/test_stage_retry.py",
+      "sha": "510f554d67f3ddd40a86c41b0502aa1b2778c0b2",
+      "size": 3588,
+      "review": "static review",
+      "test_cases": [
+        "def test_retry_keeps_the_rejected_attempts_edits"
+      ]
+    },
+    {
+      "path": "tests/test_subprocess_env.py",
+      "sha": "49f5b8527204204d217a0e84136645cd6f9685be",
+      "size": 13755,
+      "review": "static review",
+      "test_cases": [
+        "def test_scrub_env_across_launchers",
+        "def test_lab_launchers_keep_only_their_own_keys",
+        "def test_jobbench_opencode_runner_runs_as_script",
+        "def test_configured_provider_keeps_its_key"
+      ]
+    },
+    {
+      "path": "tests/test_task_input_identity.py",
+      "sha": "a1c1d0778a2c5585ee90eef08aaf6355edea317a",
+      "size": 12670,
+      "review": "static review",
+      "test_cases": [
+        "def test_digest_is_stable_for_unchanged_inputs",
+        "def test_digest_follows_the_prompt",
+        "def test_digest_follows_file_contents_and_membership",
+        "def test_digest_ignores_byproducts_and_missing_material",
+        "def test_marker_refuses_reuse_under_changed_inputs",
+        "def test_marker_without_inputs_stays_reusable",
+        "def test_caller_without_inputs_keeps_previous_behaviour",
+        "def test_changed_source_files_are_not_resumed",
+        "def test_changed_prompt_is_not_resumed",
+        "def test_summary_without_inputs_is_not_invalidated",
+        "def test_write_summary_drops_modes_from_an_older_input_identity",
+        "def test_unchanged_inputs_reuse_the_rollout",
+        "def test_changed_source_files_re_roll_the_rollout",
+        "def test_changed_instructions_re_roll_the_rollout"
+      ]
+    },
+    {
+      "path": "tests/test_workflow.py",
+      "sha": "bb4fd8bc35af8edbdeb371cf5bb6f536db43d8d7",
+      "size": 15350,
+      "review": "static review",
+      "test_cases": [
+        "def test_recursion_budget_and_resume",
+        "def test_complete_evidence_and_library_prefix",
+        "def test_invalid_proposal_retries_with_feedback_and_accumulates_cost",
+        "def test_no_entry_stays_out_of_library_on_resume",
+        "def test_failed_selection_is_never_judged",
+        "def test_failed_rerun_clears_stale_selections_in_summary",
+        "def test_failed_rejudge_keeps_grade_only_for_same_selection"
+      ]
+    },
+    {
+      "path": "third_party/README.md",
+      "sha": "ba0d8279542c82324bf025f6767d53ae759584cd",
+      "size": 972,
+      "review": "static review"
+    },
+    {
+      "path": "third_party/jb_runner/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/PROVENANCE.md",
+      "sha": "65e16ced77fe8f8b1026ebc4a7fcdfb320e40f98",
+      "size": 1363,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/codex_base_harness/AGENTS.md",
+      "sha": "327d75c88d5af5d356ef6005cedbe527908d3883",
+      "size": 116,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/LongTermMEMORY.md",
+      "sha": "e0b86091859d854d424d8d747df8de5cb31821e4",
+      "size": 114,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/guardrails.md",
+      "sha": "e4881bdc393dc77dcce700fa0c22b10420f0038b",
+      "size": 74,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/harness.yaml",
+      "sha": "a15be2beaa2b7a8664d03b15a8493f877494fad0",
+      "size": 2181,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/plugin/README.md",
+      "sha": "56758a042a9b973578730b9e67c2f47859dd7625",
+      "size": 1598,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/scripts/README.md",
+      "sha": "b0c7e509c8c27be4622b404390aad288bf13fcbb",
+      "size": 589,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/sub_agents/README.md",
+      "sha": "a1a23d3755fd5aa1c2e90540272317bb624de1e0",
+      "size": 372,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/systemprompt.md",
+      "sha": "2294860f9cd507f904916a1a1f3d65d2b1a05752",
+      "size": 370,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/tool_descriptions/tool_guidance.md",
+      "sha": "3064d02c5dde87c25bb2208a0c355f511471e238",
+      "size": 87,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/run_benchmark_codex_cli_adapt.sh",
+      "sha": "0105da58ad7567061489bc5d95236bfec2b6106a",
+      "size": 20526,
+      "review": "static review",
+      "symbols": [
+        "def walk(obj):"
+      ]
+    },
+    {
+      "path": "third_party/lab_runner/LICENSE",
+      "sha": "e04042669602230e08975f78d470c4f72ce2d027",
+      "size": 1066,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/PROVENANCE.md",
+      "sha": "25c29d8feeb7d3973f15255aa9ba1280e9e2eff4",
+      "size": 598,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/adapt_runs_cx/run_codex_lab.py",
+      "sha": "cb4ed81c72343697c1c0d1ff6c538ae4552371d9",
+      "size": 16474,
+      "review": "static review",
+      "symbols": [
+        "def _require_scratch(p: Path, what: str) -> Path:",
+        "def scratch_paths(label: str, pid: int | None = None) -> tuple[Path, Path, Path]:",
+        "def run_dir_for(run_id: str) -> Path:",
+        "def build_prompt(task_id: str, workspace: Path) -> str:",
+        "def install_harness(ws: Path, harness_dir: Path | None) -> list[str]:",
+        "def parse_session(session_path: Path) -> dict:",
+        "def doc_coverage(summary: dict, docs_dir: Path, session_text: str) -> tuple[int, int]:",
+        "def reap(hours: float) -> int:",
+        "def main(args) -> int:",
+        "    def _die(signum, _frame):"
+      ]
+    },
+    {
+      "path": "third_party/lab_runner/opencode/README.md",
+      "sha": "896362f5a8740fef38880f5dea47acf20376e34e",
+      "size": 701,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/opencode/__init__.py",
+      "sha": "59acbb58b2584bc484d8d4054bed61769c0aff1a",
+      "size": 233,
+      "review": "static review",
+      "symbols": []
+    },
+    {
+      "path": "third_party/lab_runner/opencode/render.py",
+      "sha": "747c7469296d91c169243fce843fcdeef85b9016",
+      "size": 17527,
+      "review": "static review",
+      "symbols": [
+        "def compose_prompt(skill_names: list[str], *, skill_mode: str = \"inline\") -> str:",
+        "def _copy_skill_scripts(skill_names: list[str], workspace: Path) -> None:",
+        "def render(",
+        "class RenderResult:",
+        "    def opencode_only(self) -> bool:",
+        "def is_tree(path: Path | str) -> bool:",
+        "def _strip_comments(text: str) -> str:",
+        "def _component(harness_dir: Path, rel: str) -> str:",
+        "def _script_doc(p: Path) -> str:",
+        "def _tree_names(harness_dir: Path, pattern: str) -> list[str]:",
+        "def _blank_ts_literals(src: str) -> str:",
+        "def plugin_tool_names(path: Path | str) -> list[str]:",
+        "def _ensure_mode_subagent(text: str) -> str:",
+        "def compose_body(",
+        "def _write_prompt(workspace: Path, prompt: str, prompt_mode: str, agent_name: str) -> str | None:",
+        "def render_tree("
+      ]
+    },
+    {
+      "path": "third_party/lab_runner/opencode/render_tree.py",
+      "sha": "f7a34137be1cc65292cc8b92a42c9c7c1d3deea0",
+      "size": 690,
+      "review": "static review",
+      "symbols": []
+    },
+    {
+      "path": "third_party/lab_runner/opencode/run_opencode.py",
+      "sha": "c30cdac42112314d0fa5e4e390950cb5a82e4471",
+      "size": 19781,
+      "review": "static review",
+      "symbols": [
+        "def build_prompt(task: dict, workspace: Path) -> str:",
+        "def base_tool_names() -> set[str]:",
+        "def tool_map(tool_mode: str, skill_mode: str,",
+        "def tree_extra_tools(rendered: RenderResult) -> list[str]:",
+        "def harness_inventory(rendered: RenderResult) -> dict:",
+        "def component_use(summary: dict, rendered: RenderResult) -> dict:",
+        "def write_config(workspace: Path, *, agent: str | None, max_turns: int, prompt: str,",
+        "def build_env(workspace: Path, doc_parser: str) -> dict:",
+        "def invoke(args_extra: list[str], *, base: list[str], env: dict, timeout: int,",
+        "def main(args) -> None:"
+      ]
+    },
+    {
+      "path": "third_party/lab_runner/opencode/scripts/read_doc.py",
+      "sha": "30fe95b5b1774dd3ecae0b6bb724ce6caa577e29",
+      "size": 3554,
+      "review": "static review",
+      "symbols": [
+        "def _podman_env() -> dict:",
+        "def parse_in_sandbox(path: Path, ext: str) -> int:",
+        "def _find_parsers_dir() -> Path | None:",
+        "def parse_on_host(path: Path, ext: str) -> int:",
+        "def main() -> int:"
+      ]
+    },
+    {
+      "path": "third_party/lab_runner/opencode/session.py",
+      "sha": "13e948b1a711ad3734f04f46b615605bcc25c42d",
+      "size": 4653,
+      "review": "static review",
+      "symbols": [
+        "def iter_events(session_path: Path):",
+        "def parse(session_path: Path) -> dict:",
+        "def to_transcript(session_path: Path, transcript_path: Path) -> None:",
+        "def doc_coverage(summary: dict, documents_dir: Path) -> tuple[int, int]:"
+      ]
+    },
+    {
+      "path": "third_party/lab_runner/tts_lab/__init__.py",
+      "sha": "0495a83e27de9cd7f3fdde44b384d866cfe7709a",
+      "size": 429,
+      "review": "static review",
+      "symbols": []
+    },
+    {
+      "path": "third_party/lab_runner/tts_lab/config.py",
+      "sha": "83eeb647150e2d051e930c6d88d8a586f0e03649",
+      "size": 482,
+      "review": "static review",
+      "symbols": [
+        "def task_json(task_id: str) -> dict:",
+        "def documents_dir(task_id: str) -> Path:"
+      ]
+    },
+    {
+      "path": "third_party/licenses/harvey-labs.LICENSE",
+      "sha": "e04042669602230e08975f78d470c4f72ce2d027",
+      "size": 1066,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/licenses/job-bench-eval.LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/licenses/opencode.LICENSE",
+      "sha": "6439474beed8e0271df9862eff97ffd70ec2464c",
+      "size": 1065,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/licenses/workbuddy-bench.LICENSE",
+      "sha": "d3644c78e0b06f49aad4157bbcc89798e2fdde6a",
+      "size": 10277,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/patches/harvey-labs-judge-vertex-anthropic.diff",
+      "sha": "47122e9a2d876468757c6c0fa17ab9b5d35684c2",
+      "size": 12929,
+      "review": "static review",
+      "symbols": []
+    },
+    {
+      "path": "third_party/patches/job-bench-eval-judge.diff",
+      "sha": "95279bd27eeabd2f0c62633d7314f47e7b2c717a",
+      "size": 2202,
+      "review": "static review",
+      "symbols": [
+        "diff --git a/eval/judge.py b/eval/judge.py"
+      ]
+    },
+    {
+      "path": "third_party/patches/opencode-compat.diff",
+      "sha": "eca02dd04d02fe576c87b97f62afe31ee4510615",
+      "size": 1607,
+      "review": "static review",
+      "symbols": [
+        "diff --git a/bun.lock b/bun.lock",
+        "diff --git a/packages/app/package.json b/packages/app/package.json",
+        "diff --git a/packages/opencode/src/provider/transform.ts b/packages/opencode/src/provider/transform.ts"
+      ]
+    },
+    {
+      "path": "third_party/patches/workbuddy-bench-runtime.diff",
+      "sha": "9797a9875b7fc15453fd4c227136be6cd15c90df",
+      "size": 43663,
+      "review": "static review",
+      "symbols": [
+        "diff --git a/src/workbuddy_bench/proxy/config.py b/src/workbuddy_bench/proxy/config.py",
+        "diff --git a/src/workbuddy_bench/proxy/main.py b/src/workbuddy_bench/proxy/main.py",
+        "diff --git a/src/workbuddy_bench/proxy/pipeline.py b/src/workbuddy_bench/proxy/pipeline.py",
+        "diff --git a/src/workbuddy_bench/proxy/sender.py b/src/workbuddy_bench/proxy/sender.py",
+        "diff --git a/src/workbuddy_bench/runner/config_loaders.py b/src/workbuddy_bench/runner/config_loaders.py",
+        "diff --git a/src/workbuddy_bench/runner/harness_adapters.py b/src/workbuddy_bench/runner/harness_adapters.py",
+        "diff --git a/src/workbuddy_bench/runner/prepare_job.py b/src/workbuddy_bench/runner/prepare_job.py",
+        "diff --git a/src/workbuddy_bench/runner/proxy_config.py b/src/workbuddy_bench/runner/proxy_config.py",
+        "diff --git a/src/workbuddy_bench/runner/resolve_manifest.py b/src/workbuddy_bench/runner/resolve_manifest.py",
+        "diff --git a/scripts/dataset/fetch-dataset.sh b/scripts/dataset/fetch-dataset.sh"
+      ]
+    },
+    {
+      "path": "third_party/wb_runner/LICENSE",
+      "sha": "d3644c78e0b06f49aad4157bbcc89798e2fdde6a",
+      "size": 10277,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/PROVENANCE.md",
+      "sha": "4d099148e568e703791704cd6df501c96fa44479",
+      "size": 626,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/agents/codex_agent.py",
+      "sha": "f42dbc398a3c70adf23784f498f9524571ea734d",
+      "size": 17095,
+      "review": "static review",
+      "symbols": [
+        "class CodexAgent(BaseInstalledAgent):",
+        "    def __init__(self, logs_dir: Path, *args, **kwargs):",
+        "    def name() -> str:",
+        "    def get_version_command(self) -> str | None:",
+        "    def parse_version(self, stdout: str) -> str:",
+        "    def _config_toml(self, bridge_url: str) -> str:",
+        "    def populate_context_post_run(self, context: AgentContext) -> None:",
+        "    def _read_events(self) -> list[dict] | None:",
+        "    def _item_tool_call(item: dict) -> ToolCall | None:",
+        "    def _build_trajectory(self, events: list[dict]) -> Trajectory | None:"
+      ]
+    },
+    {
+      "path": "third_party/wb_runner/agents/codex_harness_agent.py",
+      "sha": "2e1e356b0a7400b1328cbac685019cc56ed3f8fd",
+      "size": 3155,
+      "review": "static review",
+      "symbols": [
+        "class CodexHarnessAgent(CodexAgent):",
+        "    def __init__(self, logs_dir: Path, *args, **kwargs):",
+        "    def name() -> str:",
+        "    def _harness_payload(self) -> tuple[bytes, int]:"
+      ]
+    },
+    {
+      "path": "third_party/wb_runner/agents/oc_agent.py",
+      "sha": "eeac9f6b1b7c6add26ba8f19e0d81ede027d85b0",
+      "size": 20695,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/agents/oc_harness_agent.py",
+      "sha": "2aee77633694dba005aef060f22b50978932d713",
+      "size": 4388,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/codex-harness/_defaults.yaml",
+      "sha": "e29b33f689f953d98079097563c3f2c3a0866319",
+      "size": 413,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/codex-harness/versions/0.144.6.yaml",
+      "sha": "7f804e9b9dcddbad534cfc929199e38686bd49b4",
+      "size": 124,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/oc-harness/_defaults.yaml",
+      "sha": "60632b62fb537abe6a61eb53faf6cdeb68d9d65d",
+      "size": 1861,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/oc-harness/versions/1.14.18.yaml",
+      "sha": "29ef983a887ba914fb90770c6739454379df10ab",
+      "size": 1293,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/CONFIG.md",
+      "sha": "1a7166d9262e6d9509f628b22bb28e8804834da9",
+      "size": 337,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/_defaults.yaml",
+      "sha": "20a45f1a07f932af707a3fddb6eb4209fabd4acf",
+      "size": 1594,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/docker/Dockerfile",
+      "sha": "ee558fbad3d3beb3344d46a63f57bc832ad1170b",
+      "size": 4536,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/presets/settings/v1_14.json",
+      "sha": "c0fd7cb7206c5db1b790b2fe59d495dafbf9eb53",
+      "size": 350,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/versions/1.14.18.yaml",
+      "sha": "ee4df0336757b409554d769a6c296c8b189d3db6",
+      "size": 1240,
+      "review": "inventory only"
+    }
+  ],
+  "findings": [
+    "runmark fingerprints and completion markers",
+    "tree validation and reserved scripts",
+    "prompts evidence boundary and invariant/domain learning",
+    "preflight checks without model calls",
+    "bridge optional LiteLLM",
+    "library permits deletion and replacement",
+    "ledger budget not master record",
+    "third party separate licenses and pinned dependencies",
+    "environment scrub list not comprehensive isolation",
+    "JobBench and LAB artifact fingerprints and delivery checks",
+    "WorkBuddy trial identity and concurrent execution",
+    "wb_render document extraction and path admission",
+    "substrate protocol for independent executor adapters",
+    "demo deterministic adapter",
+    "Original test suite inspected by test-case inventory; not executed",
+    "Third-party runner and compatibility patch symbol review; runtime untested"
+  ],
+  "pending": [
+    "remaining source review",
+    "binary asset inspection",
+    "runtime tests",
+    "private master record update"
+  ],
+  "originals_modified": false
+}
