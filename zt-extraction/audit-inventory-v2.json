@@ -1,0 +1,865 @@
+{
+  "date": "2026-12-18",
+  "source": "6868817518876de8fd170c6a8354daca273b6191",
+  "scope": "complete tree inventory; partial static review",
+  "files": [
+    {
+      "path": ".env.example",
+      "sha": "1d61adbb605e46cbfcba76ee4ccb88859bab1680",
+      "size": 1038,
+      "review": "inventory only"
+    },
+    {
+      "path": ".gitignore",
+      "sha": "9e8be10a1e8171adc6f2d15359d8ec19cdb64cb7",
+      "size": 383,
+      "review": "inventory only"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "b16bd944285bc0e5c8f354249f8b61017c8783ff",
+      "size": 1129,
+      "review": "inventory only"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "size": 11358,
+      "review": "inventory only"
+    },
+    {
+      "path": "MANIFEST.in",
+      "sha": "e7cc8b27fe7a1f48dd9c9c66d43f27eddd6943b3",
+      "size": 265,
+      "review": "inventory only"
+    },
+    {
+      "path": "README.md",
+      "sha": "a5e91206948cd3d5bbed30c2a951923020e780d2",
+      "size": 9374,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/Harness2-wordmark.png",
+      "sha": "f2e7b32e75c98a4cadc519a1e25710527677ff66",
+      "size": 499744,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/components.png",
+      "sha": "aed42ec94a60d74555ab4eb93c442ebb8be6e4c1",
+      "size": 217954,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/harness2-setup.gif",
+      "sha": "1e82df991c75083f5a7135efd4902b11b5cf2f54",
+      "size": 137560,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/harness2-video.mp4",
+      "sha": "32e4f3da2cdf6357da1be6d77d8dfb74e1e9d34d",
+      "size": 2989993,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/harness2_pipeline.png",
+      "sha": "64fac99cc9392ccac4c5b24fe6e937f3a509da54",
+      "size": 390625,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/harness2_recursion_modes.png",
+      "sha": "91f55033bde219bdca0203ed774c655d85bfc3e4",
+      "size": 355713,
+      "review": "inventory only"
+    },
+    {
+      "path": "assets/logo.png",
+      "sha": "80dce74034a0c8e86dd892a30304569a59d82e75",
+      "size": 2455503,
+      "review": "inventory only"
+    },
+    {
+      "path": "dependencies/ASSETS.json",
+      "sha": "9eca93a8353773361f12fc633847c2fe5ac40686",
+      "size": 5856,
+      "review": "static review"
+    },
+    {
+      "path": "dependencies/PINNED.md",
+      "sha": "bd62a57c55dbdd57b071457b6e4c41ad75076278",
+      "size": 2258,
+      "review": "static review"
+    },
+    {
+      "path": "dependencies/README.md",
+      "sha": "85346f2219d9652b3ff3dbc1d683d8c1a734341c",
+      "size": 1377,
+      "review": "inventory only"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "sha": "18ca85f02a817aaf891a19b999cbe2d9b322f003",
+      "size": 5894,
+      "review": "inventory only"
+    },
+    {
+      "path": "docs/EXPERIMENTS.md",
+      "sha": "bd52e1506037d172a03c128427881d5342bbace7",
+      "size": 5414,
+      "review": "inventory only"
+    },
+    {
+      "path": "docs/SETUP.md",
+      "sha": "43e502f55ec68acffb065544260b3a3f20578b02",
+      "size": 7057,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/__init__.py",
+      "sha": "e2bf767dbe010e23fd18e416ea21f438b1a1fc93",
+      "size": 639,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/benchmarks/__init__.py",
+      "sha": "828e61ff724e26221ad6691622367de1c269b45e",
+      "size": 632,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/benchmarks/jb_opencode_runner.py",
+      "sha": "fd2eaf89c8c1d9075d8ef5c772352be9422eccec",
+      "size": 13196,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/benchmarks/jobbench.py",
+      "sha": "5647a367611369f8ababf085156cd294b79ee90f",
+      "size": 52082,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/benchmarks/lab.py",
+      "sha": "86099e977ccc86264eb00d21b7a41a7c943eb1f7",
+      "size": 46045,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/benchmarks/tasks.py",
+      "sha": "6fff81cdd53906703a6c88bb3f78f4e4c5ff235a",
+      "size": 3901,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/benchmarks/wb_render.py",
+      "sha": "3c5bee619d4dd1c42738ff4c8663aa1a211088d2",
+      "size": 20690,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/benchmarks/workbuddy.py",
+      "sha": "c420ed2f180abfdbbbecd015b0c0d10002b8d3aa",
+      "size": 41933,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/cli/__init__.py",
+      "sha": "3c22791bce99b5be50410877a25d0be02709a896",
+      "size": 631,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/cli/_common.py",
+      "sha": "06d413073885de370ab8936e13824a315d69e4f6",
+      "size": 5520,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/cli/bridge.py",
+      "sha": "3e340bf89e74a3dbf79dca3756c6133294733832",
+      "size": 3728,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/cli/check.py",
+      "sha": "638eaab5c60e46a0ea5c3fe3b02a4e649c9df65b",
+      "size": 1745,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/cli/demo.py",
+      "sha": "2d957dba34890d76f5cf41cf5e31e4ebe79b6771",
+      "size": 2141,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/cli/judge.py",
+      "sha": "fe1887727ea746f7e52ffd5987c37c122ec4d7ea",
+      "size": 8438,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/cli/report.py",
+      "sha": "8f80fc56efd3a3337184fc8d7e10d62f6665b1e5",
+      "size": 4428,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/cli/run_sweep.py",
+      "sha": "0876f4e68f3b92a4cf9d6838223c00e2ef960d27",
+      "size": 9359,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/cli/setup.py",
+      "sha": "6c9afc352d7fa7ea36732bc5856042398eb6421c",
+      "size": 4361,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/config.py",
+      "sha": "3228888f7d73d81a576997bcc1ca28ef06869d7e",
+      "size": 8514,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/core/__init__.py",
+      "sha": "d59d80d5c6ccb02d7d224fce5435fe4d928125c8",
+      "size": 802,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/core/context.py",
+      "sha": "72f2868b06c13e30c031cb91c0f04dcd80293ec9",
+      "size": 21597,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/judge.py",
+      "sha": "37ad093845489df7f7685b5a97faf076ef1aab9b",
+      "size": 5545,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/ledger.py",
+      "sha": "319a6697758d05294dab9f42e8f8700759d7e6f6",
+      "size": 4536,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/library.py",
+      "sha": "39e50684b4044e483a3c16a447958044d4b5e6de",
+      "size": 8449,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/prompts.py",
+      "sha": "9ccacf23b64ac15b06a1939f26224960f56d757c",
+      "size": 66499,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/proposer.py",
+      "sha": "0652863b345f163eadc60c3ec79c5284f551b516",
+      "size": 18500,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/recursion.py",
+      "sha": "0afe2140db2d5d1df4597a86832526d4ad680e90",
+      "size": 19376,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/report.py",
+      "sha": "b7ecf6e42a1061218b0eb8cde9c441c136e28e72",
+      "size": 6183,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/runmark.py",
+      "sha": "afa1287ba597631ac4a7bb99e985ed19d18c04b4",
+      "size": 6321,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/schedule.py",
+      "sha": "293767e9e3c1d6bd81fd59a66988c9025bf3c2d8",
+      "size": 33567,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/selection.py",
+      "sha": "2cf04f50e35fd82d7abaea279a83b4a7eb4c2193",
+      "size": 18262,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/spec.py",
+      "sha": "e58d14852490b2d4ae3aa6da1c1c796e3e961b48",
+      "size": 9720,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/core/tree.py",
+      "sha": "c9bf1341226aac448f6ec82038cb6d3896799412",
+      "size": 16265,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/demo.py",
+      "sha": "befb05a4c5d5d5a8e8dd16143ea0759ca1fc3ff6",
+      "size": 6978,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/install.py",
+      "sha": "e126bc42402164f3886e3d1a13c3a03ac3e6bc20",
+      "size": 12499,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/preflight.py",
+      "sha": "93651cde7318f60a401a05e88ce53a1405caac6f",
+      "size": 6533,
+      "review": "static review"
+    },
+    {
+      "path": "harness2/substrate/__init__.py",
+      "sha": "3fa7f651352570390e081742a555549f74c40c9b",
+      "size": 1155,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/substrate/base.py",
+      "sha": "19ef1dac7c07e1788e1a99fbdd1e7b833da44a41",
+      "size": 2891,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/substrate/codex.py",
+      "sha": "e7b58f9cdb2a570927c114ff825f818584e612da",
+      "size": 18094,
+      "review": "inventory only"
+    },
+    {
+      "path": "harness2/substrate/opencode.py",
+      "sha": "02a02c6a3c507d9ab86994e860500934949dfd68",
+      "size": 15605,
+      "review": "inventory only"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "d5892bea7cfd1d2a6d509b057a9cb6a66d6901ae",
+      "size": 1195,
+      "review": "inventory only"
+    },
+    {
+      "path": "scripts/check_provenance.py",
+      "sha": "84dd8a3647f4847f73df68e9e7668560cb9507ba",
+      "size": 1463,
+      "review": "inventory only"
+    },
+    {
+      "path": "scripts/check_setup.py",
+      "sha": "a6d231f437a5271c2ffa5a8c7787c12101131939",
+      "size": 749,
+      "review": "inventory only"
+    },
+    {
+      "path": "scripts/render_readme_typing.py",
+      "sha": "d01d722d7df9f0a599700038a78d00a1228c4fd8",
+      "size": 5712,
+      "review": "inventory only"
+    },
+    {
+      "path": "scripts/run_jobbench.sh",
+      "sha": "1ad4601a90984a8981853abeaa7a685ae0c1a1ad",
+      "size": 1780,
+      "review": "inventory only"
+    },
+    {
+      "path": "scripts/run_lab.sh",
+      "sha": "a16eba9dde999fdde6fe78bbf189e47558009660",
+      "size": 1772,
+      "review": "inventory only"
+    },
+    {
+      "path": "scripts/run_workbuddy.sh",
+      "sha": "2efb72f94dcfd92271d59074811613995d996b7f",
+      "size": 1867,
+      "review": "inventory only"
+    },
+    {
+      "path": "scripts/setup_benchmark.py",
+      "sha": "871d1cb9bb960319a85c028f1cde162f2fd13d73",
+      "size": 749,
+      "review": "inventory only"
+    },
+    {
+      "path": "scripts/split_tasks.py",
+      "sha": "8a778e7c3060ab18d8071fc62705b91b58332339",
+      "size": 2596,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/.gitattributes",
+      "sha": "5ce042472124402beb14f0ff9a31fa851d22dcda",
+      "size": 89,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/LICENSE",
+      "sha": "e04042669602230e08975f78d470c4f72ce2d027",
+      "size": 1066,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/PROVENANCE.json",
+      "sha": "6bb130774ddbd75230f808831d86882ca90014c2",
+      "size": 1001,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/evaluation/judge.py.txt",
+      "sha": "ffad89de4f0373c1681c9cd48e70a060a7ca0bc9",
+      "size": 10042,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/evaluation/prompts/rubric_criterion.txt",
+      "sha": "9e6a77b950e1253768f4d8483f252c4e7dd5d662",
+      "size": 531,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/evaluation/run_eval.py.txt",
+      "sha": "6db35dd41cf7f1e03b00bcd2d3e29f7daa1b0235",
+      "size": 11243,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/harvey-labs/evaluation/scoring.py.txt",
+      "sha": "4eb974309aef9df3b69f25bf2582e04877fd622c",
+      "size": 14895,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/job-bench-eval/.gitattributes",
+      "sha": "5ce042472124402beb14f0ff9a31fa851d22dcda",
+      "size": 89,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/job-bench-eval/PROVENANCE.json",
+      "sha": "60eb459a82a14e808dddb5073487868f590249fa",
+      "size": 528,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/fixtures/job-bench-eval/judge.py.txt",
+      "sha": "84129691e22b6d0dff0d78c887b8315f4fb65218",
+      "size": 32186,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_baseline_judge.py",
+      "sha": "2a1d640c5b6ffe6d0f2eb44901eba3d9a792f70a",
+      "size": 5796,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_env_example.py",
+      "sha": "c3aabe72f148dcbe8ee7a7907a47e6e74536181a",
+      "size": 3376,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_jobbench_killed_rollout.py",
+      "sha": "d83d1b0f30dde65f4ffb89f18982c1953f5895bd",
+      "size": 6264,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_jobbench_rollout_isolation.py",
+      "sha": "e52132adbd23f42e49ec3fb20cb350d2e61f5e80",
+      "size": 6719,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_jobbench_worker_failure.py",
+      "sha": "cab2f19978075d87e10fd61f29584dd8e58c29dc",
+      "size": 8272,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_lab_judge_patch.py",
+      "sha": "217d45d183ce00615fd22e48fff261dd8ce9ea48",
+      "size": 8293,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_lab_nested_deliverables.py",
+      "sha": "698bcd233200182c9548c07f9d15d8105d4b89f6",
+      "size": 8323,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_proposer_failures.py",
+      "sha": "6bce97ab43eef3987f994ea6eb6f3c945826a508",
+      "size": 12681,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_proposer_session_errors.py",
+      "sha": "7eef53d9bf6420adfa9f011b3729d30b6fe94a00",
+      "size": 3988,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_requested_mode_resume.py",
+      "sha": "a23673ac31adb79ad19c4dbfcfc05b7c12729ff4",
+      "size": 2814,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_runner_seed.py",
+      "sha": "a2534fbaafb265e834a43181277f80150727a62a",
+      "size": 5880,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_stage_retry.py",
+      "sha": "510f554d67f3ddd40a86c41b0502aa1b2778c0b2",
+      "size": 3588,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_subprocess_env.py",
+      "sha": "49f5b8527204204d217a0e84136645cd6f9685be",
+      "size": 13755,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_task_input_identity.py",
+      "sha": "a1c1d0778a2c5585ee90eef08aaf6355edea317a",
+      "size": 12670,
+      "review": "inventory only"
+    },
+    {
+      "path": "tests/test_workflow.py",
+      "sha": "bb4fd8bc35af8edbdeb371cf5bb6f536db43d8d7",
+      "size": 15350,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/README.md",
+      "sha": "ba0d8279542c82324bf025f6767d53ae759584cd",
+      "size": 972,
+      "review": "static review"
+    },
+    {
+      "path": "third_party/jb_runner/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/PROVENANCE.md",
+      "sha": "65e16ced77fe8f8b1026ebc4a7fcdfb320e40f98",
+      "size": 1363,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/codex_base_harness/AGENTS.md",
+      "sha": "327d75c88d5af5d356ef6005cedbe527908d3883",
+      "size": 116,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/LongTermMEMORY.md",
+      "sha": "e0b86091859d854d424d8d747df8de5cb31821e4",
+      "size": 114,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/guardrails.md",
+      "sha": "e4881bdc393dc77dcce700fa0c22b10420f0038b",
+      "size": 74,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/harness.yaml",
+      "sha": "a15be2beaa2b7a8664d03b15a8493f877494fad0",
+      "size": 2181,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/plugin/README.md",
+      "sha": "56758a042a9b973578730b9e67c2f47859dd7625",
+      "size": 1598,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/scripts/README.md",
+      "sha": "b0c7e509c8c27be4622b404390aad288bf13fcbb",
+      "size": 589,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/sub_agents/README.md",
+      "sha": "a1a23d3755fd5aa1c2e90540272317bb624de1e0",
+      "size": 372,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/systemprompt.md",
+      "sha": "2294860f9cd507f904916a1a1f3d65d2b1a05752",
+      "size": 370,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/harness_baseline_oc/tool_descriptions/tool_guidance.md",
+      "sha": "3064d02c5dde87c25bb2208a0c355f511471e238",
+      "size": 87,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/jb_runner/run_benchmark_codex_cli_adapt.sh",
+      "sha": "0105da58ad7567061489bc5d95236bfec2b6106a",
+      "size": 20526,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/LICENSE",
+      "sha": "e04042669602230e08975f78d470c4f72ce2d027",
+      "size": 1066,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/PROVENANCE.md",
+      "sha": "25c29d8feeb7d3973f15255aa9ba1280e9e2eff4",
+      "size": 598,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/adapt_runs_cx/run_codex_lab.py",
+      "sha": "cb4ed81c72343697c1c0d1ff6c538ae4552371d9",
+      "size": 16474,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/opencode/README.md",
+      "sha": "896362f5a8740fef38880f5dea47acf20376e34e",
+      "size": 701,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/opencode/__init__.py",
+      "sha": "59acbb58b2584bc484d8d4054bed61769c0aff1a",
+      "size": 233,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/opencode/render.py",
+      "sha": "747c7469296d91c169243fce843fcdeef85b9016",
+      "size": 17527,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/opencode/render_tree.py",
+      "sha": "f7a34137be1cc65292cc8b92a42c9c7c1d3deea0",
+      "size": 690,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/opencode/run_opencode.py",
+      "sha": "c30cdac42112314d0fa5e4e390950cb5a82e4471",
+      "size": 19781,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/opencode/scripts/read_doc.py",
+      "sha": "30fe95b5b1774dd3ecae0b6bb724ce6caa577e29",
+      "size": 3554,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/opencode/session.py",
+      "sha": "13e948b1a711ad3734f04f46b615605bcc25c42d",
+      "size": 4653,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/tts_lab/__init__.py",
+      "sha": "0495a83e27de9cd7f3fdde44b384d866cfe7709a",
+      "size": 429,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/lab_runner/tts_lab/config.py",
+      "sha": "83eeb647150e2d051e930c6d88d8a586f0e03649",
+      "size": 482,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/licenses/harvey-labs.LICENSE",
+      "sha": "e04042669602230e08975f78d470c4f72ce2d027",
+      "size": 1066,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/licenses/job-bench-eval.LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/licenses/opencode.LICENSE",
+      "sha": "6439474beed8e0271df9862eff97ffd70ec2464c",
+      "size": 1065,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/licenses/workbuddy-bench.LICENSE",
+      "sha": "d3644c78e0b06f49aad4157bbcc89798e2fdde6a",
+      "size": 10277,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/patches/harvey-labs-judge-vertex-anthropic.diff",
+      "sha": "47122e9a2d876468757c6c0fa17ab9b5d35684c2",
+      "size": 12929,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/patches/job-bench-eval-judge.diff",
+      "sha": "95279bd27eeabd2f0c62633d7314f47e7b2c717a",
+      "size": 2202,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/patches/opencode-compat.diff",
+      "sha": "eca02dd04d02fe576c87b97f62afe31ee4510615",
+      "size": 1607,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/patches/workbuddy-bench-runtime.diff",
+      "sha": "9797a9875b7fc15453fd4c227136be6cd15c90df",
+      "size": 43663,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/LICENSE",
+      "sha": "d3644c78e0b06f49aad4157bbcc89798e2fdde6a",
+      "size": 10277,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/PROVENANCE.md",
+      "sha": "4d099148e568e703791704cd6df501c96fa44479",
+      "size": 626,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/agents/codex_agent.py",
+      "sha": "f42dbc398a3c70adf23784f498f9524571ea734d",
+      "size": 17095,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/agents/codex_harness_agent.py",
+      "sha": "2e1e356b0a7400b1328cbac685019cc56ed3f8fd",
+      "size": 3155,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/agents/oc_agent.py",
+      "sha": "eeac9f6b1b7c6add26ba8f19e0d81ede027d85b0",
+      "size": 20695,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/agents/oc_harness_agent.py",
+      "sha": "2aee77633694dba005aef060f22b50978932d713",
+      "size": 4388,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/codex-harness/_defaults.yaml",
+      "sha": "e29b33f689f953d98079097563c3f2c3a0866319",
+      "size": 413,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/codex-harness/versions/0.144.6.yaml",
+      "sha": "7f804e9b9dcddbad534cfc929199e38686bd49b4",
+      "size": 124,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/oc-harness/_defaults.yaml",
+      "sha": "60632b62fb537abe6a61eb53faf6cdeb68d9d65d",
+      "size": 1861,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/oc-harness/versions/1.14.18.yaml",
+      "sha": "29ef983a887ba914fb90770c6739454379df10ab",
+      "size": 1293,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/CONFIG.md",
+      "sha": "1a7166d9262e6d9509f628b22bb28e8804834da9",
+      "size": 337,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/_defaults.yaml",
+      "sha": "20a45f1a07f932af707a3fddb6eb4209fabd4acf",
+      "size": 1594,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/docker/Dockerfile",
+      "sha": "ee558fbad3d3beb3344d46a63f57bc832ad1170b",
+      "size": 4536,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/presets/settings/v1_14.json",
+      "sha": "c0fd7cb7206c5db1b790b2fe59d495dafbf9eb53",
+      "size": 350,
+      "review": "inventory only"
+    },
+    {
+      "path": "third_party/wb_runner/configs/harnesses/opencode/versions/1.14.18.yaml",
+      "sha": "ee4df0336757b409554d769a6c296c8b189d3db6",
+      "size": 1240,
+      "review": "inventory only"
+    }
+  ],
+  "findings": [
+    "runmark fingerprints and completion markers",
+    "tree validation and reserved scripts",
+    "prompts evidence boundary and invariant/domain learning",
+    "preflight checks without model calls",
+    "bridge optional LiteLLM",
+    "library permits deletion and replacement",
+    "ledger budget not master record",
+    "third party separate licenses and pinned dependencies",
+    "environment scrub list not comprehensive isolation"
+  ],
+  "pending": [
+    "remaining source review",
+    "binary asset inspection",
+    "runtime tests",
+    "private master record update"
+  ],
+  "originals_modified": false
+}
