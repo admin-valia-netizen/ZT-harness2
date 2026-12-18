@@ -1,0 +1,413 @@
+{
+  "scope": "targeted static review",
+  "findings": [
+    {
+      "path": "harness2/core/recursion.py",
+      "sha": "0afe2140db2d5d1df4597a86832526d4ad680e90",
+      "lines": [
+        {
+          "line": 12,
+          "text": "# See the License for the specific language governing permissions and"
+        },
+        {
+          "line": 54,
+          "text": "    cached: bool = False"
+        },
+        {
+          "line": 102,
+          "text": "                    \"cached\": s.cached,"
+        },
+        {
+          "line": 121,
+          "text": "    \"\"\"Repair then validate a proposed tree: (kept_base, \"\") if accepted, else the error.\"\"\""
+        },
+        {
+          "line": 128,
+          "text": "        harness_tree.validate("
+        },
+        {
+          "line": 131,
+          "text": "            allow_subagents=adapter.spec.allow_subagents,"
+        },
+        {
+          "line": 134,
+          "text": "        adapter.validate_tree(new)"
+        },
+        {
+          "line": 185,
+          "text": "    all_cached = True"
+        },
+        {
+          "line": 192,
+          "text": "                    f\"\\n\\n# YOUR PREVIOUS ATTEMPT WAS REJECTED\\n\\n{err}\\n\\n\""
+        },
+        {
+          "line": 207,
+          "text": "            all_cached = False"
+        },
+        {
+          "line": 210,
+          "text": "        spent_calls += 0 if reply.cached else max(1, reply.attempts)"
+        },
+        {
+          "line": 211,
+          "text": "        all_cached = all_cached and reply.cached"
+        },
+        {
+          "line": 219,
+          "text": "        rejected: list[str] = []"
+        },
+        {
+          "line": 220,
+          "text": "        new = harness_tree.read_tree(surface, reply.workspace, rejected=rejected)"
+        },
+        {
+          "line": 224,
+          "text": "        if rejected:"
+        },
+        {
+          "line": 227,
+          "text": "                + \", \".join(sorted(rejected)[:6])"
+        },
+        {
+          "line": 248,
+          "text": "            cached=all_cached,"
+        },
+        {
+          "line": 260,
+          "text": "        cached=all_cached,"
+        },
+        {
+          "line": 268,
+          "text": "        ledger.session(stage.label, stage.usd, cached=stage.cached, attempts=stage.attempts)"
+        }
+      ]
+    },
+    {
+      "path": "harness2/core/tree.py",
+      "sha": "c9bf1341226aac448f6ec82038cb6d3896799412",
+      "lines": [
+        {
+          "line": 12,
+          "text": "# See the License for the specific language governing permissions and"
+        },
+        {
+          "line": 15,
+          "text": "\"\"\"The c1..c8 component tree: read, validate, write, diff — parametrised by SurfaceSpec."
+        },
+        {
+          "line": 58,
+          "text": "    reject_empty_always_on: bool = False"
+        },
+        {
+          "line": 83,
+          "text": "    \"\"\"Normalise a relative path, rejecting escapes before it is joined to a directory.\"\"\""
+        },
+        {
+          "line": 92,
+          "text": "def is_allowed(surface: SurfaceSpec, rel: str) -> bool:"
+        },
+        {
+          "line": 127,
+          "text": "def read_tree(surface: SurfaceSpec, d: Path | str, *, rejected: list[str] | None = None) -> Tree:"
+        },
+        {
+          "line": 130,
+          "text": "    Pass `rejected` to collect paths that exist on disk but are off the surface."
+        },
+        {
+          "line": 143,
+          "text": "        if not is_allowed(surface, rel):"
+        },
+        {
+          "line": 144,
+          "text": "            if rejected is not None:"
+        },
+        {
+          "line": 145,
+          "text": "                rejected.append(rel)"
+        },
+        {
+          "line": 168,
+          "text": "        if is_allowed(surface, rel) or rel in stub_set:"
+        },
+        {
+          "line": 217,
+          "text": "    \"\"\"Validate the hooks file against the schema the framework dispatches; a malformed one"
+        },
+        {
+          "line": 302,
+          "text": "    surface: SurfaceSpec, tree: Tree, allow_subagents: bool, errs: list[str]"
+        },
+        {
+          "line": 306,
+          "text": "    if subs and not allow_subagents:"
+        },
+        {
+          "line": 336,
+          "text": "def validate("
+        },
+        {
+          "line": 340,
+          "text": "    allow_subagents: bool = True,"
+        },
+        {
+          "line": 344,
+          "text": "    \"\"\"Raise ValueError listing every problem; return a census of the validated tree.\"\"\""
+        },
+        {
+          "line": 355,
+          "text": "    if surface.reject_empty_always_on and not body.strip():"
+        },
+        {
+          "line": 362,
+          "text": "    subs = _check_subagents(surface, tree, allow_subagents, errs)"
+        }
+      ]
+    },
+    {
+      "path": "harness2/core/proposer.py",
+      "sha": "0652863b345f163eadc60c3ec79c5284f551b516",
+      "lines": [
+        {
+          "line": 12,
+          "text": "# See the License for the specific language governing permissions and"
+        },
+        {
+          "line": 28,
+          "text": "import subprocess"
+        },
+        {
+          "line": 52,
+          "text": "    \"\"\"A call did not produce a usable reply. Never swallowed into an empty string.\"\"\""
+        },
+        {
+          "line": 70,
+          "text": "    cached: bool = False"
+        },
+        {
+          "line": 97,
+          "text": "        e = config.scrub_env(keep=keep)"
+        },
+        {
+          "line": 135,
+          "text": "        cached = self._cached(label, cache_key, require_workspace=bool(harvest))"
+        },
+        {
+          "line": 136,
+          "text": "        if cached is not None:"
+        },
+        {
+          "line": 137,
+          "text": "            self._calls.append(cached)"
+        },
+        {
+          "line": 138,
+          "text": "            return cached"
+        },
+        {
+          "line": 176,
+          "text": "            except subprocess.TimeoutExpired:"
+        },
+        {
+          "line": 181,
+          "text": "                shutil.rmtree(tmp, ignore_errors=True)"
+        },
+        {
+          "line": 207,
+          "text": "            \"--dangerously-skip-permissions\","
+        },
+        {
+          "line": 224,
+          "text": "        p = subprocess.run("
+        },
+        {
+          "line": 230,
+          "text": "            stdout=subprocess.PIPE,"
+        },
+        {
+          "line": 231,
+          "text": "            stderr=subprocess.PIPE,"
+        },
+        {
+          "line": 261,
+          "text": "        env[\"OPENCODE_PERMISSION\"] = json.dumps("
+        },
+        {
+          "line": 262,
+          "text": "            {\"external_directory\": {\"*\": \"deny\", str(cwd): \"allow\", f\"{cwd}/**\": \"allow\"}}"
+        },
+        {
+          "line": 285,
+          "text": "        p = subprocess.run("
+        },
+        {
+          "line": 290,
+          "text": "            stdout=subprocess.PIPE,"
+        },
+        {
+          "line": 291,
+          "text": "            stderr=subprocess.PIPE,"
+        },
+        {
+          "line": 316,
+          "text": "        shutil.rmtree(dest, ignore_errors=True)"
+        },
+        {
+          "line": 333,
+          "text": "    def _cached("
+        },
+        {
+          "line": 349,
+          "text": "            cached=True,"
+        },
+        {
+          "line": 386,
+          "text": "        shutil.rmtree(paths[\"workspace\"], ignore_errors=True)"
+        },
+        {
+          "line": 443,
+          "text": "    event. All text events are joined, so a trailing terminator event cannot swallow the"
+        },
+        {
+          "line": 506,
+          "text": "    h = hashlib.sha256()"
+        }
+      ]
+    },
+    {
+      "path": "harness2/substrate/codex.py",
+      "sha": "e7b58f9cdb2a570927c114ff825f818584e612da",
+      "lines": [
+        {
+          "line": 12,
+          "text": "# See the License for the specific language governing permissions and"
+        },
+        {
+          "line": 63,
+          "text": "            \"PermissionRequest\","
+        },
+        {
+          "line": 74,
+          "text": "    reject_empty_always_on=True,"
+        },
+        {
+          "line": 166,
+          "text": "            \"--dangerously-bypass-approvals-and-sandbox\","
+        },
+        {
+          "line": 167,
+          "text": "            \"--dangerously-bypass-hook-trust\","
+        },
+        {
+          "line": 181,
+          "text": "        env = config.scrub_env(base_env)"
+        },
+        {
+          "line": 436,
+          "text": "                    \"[HARNESS] turn completed | tokens in={i} cached={c} out={o} \""
+        },
+        {
+          "line": 439,
+          "text": "                        c=usage.get(\"cached_input_tokens\"),"
+        }
+      ]
+    },
+    {
+      "path": "harness2/config.py",
+      "sha": "3228888f7d73d81a576997bcc1ca28ef06869d7e",
+      "lines": [
+        {
+          "line": 12,
+          "text": "# See the License for the specific language governing permissions and"
+        },
+        {
+          "line": 182,
+          "text": "def validate_models(*, judge: bool = False) -> None:"
+        },
+        {
+          "line": 193,
+          "text": "SCRUB_ENV = frozenset("
+        },
+        {
+          "line": 220,
+          "text": "def scrub_env("
+        },
+        {
+          "line": 225,
+          "text": "    drop = SCRUB_ENV - set(keep)"
+        },
+        {
+          "line": 229,
+          "text": "# The SCRUB_ENV names an OpenCode provider reads for its own credentials (models.dev `env`;"
+        }
+      ]
+    },
+    {
+      "path": "harness2/core/runmark.py",
+      "sha": "afa1287ba597631ac4a7bb99e985ed19d18c04b4",
+      "lines": [
+        {
+          "line": 12,
+          "text": "# See the License for the specific language governing permissions and"
+        },
+        {
+          "line": 157,
+          "text": "    \"\"\"Legacy markers carry no input identity and are not invalidated by its arrival.\"\"\""
+        }
+      ]
+    },
+    {
+      "path": "harness2/core/library.py",
+      "sha": "39e50684b4044e483a3c16a447958044d4b5e6de",
+      "lines": [
+        {
+          "line": 12,
+          "text": "# See the License for the specific language governing permissions and"
+        },
+        {
+          "line": 96,
+          "text": "                shutil.rmtree(d, ignore_errors=True)"
+        },
+        {
+          "line": 126,
+          "text": "        shutil.rmtree(d / \"harness\", ignore_errors=True)"
+        }
+      ]
+    },
+    {
+      "path": "third_party/licenses/workbuddy-bench.LICENSE",
+      "sha": "d3644c78e0b06f49aad4157bbcc89798e2fdde6a",
+      "lines": [
+        {
+          "line": 3,
+          "text": "Copyright (C) 2026 Tencent. All rights reserved. WorkBuddy Bench IS NOT INTENDED FOR USE WITHIN THE EUROPEAN UNION."
+        },
+        {
+          "line": 13,
+          "text": "0. Additional Territorial Limitation"
+        },
+        {
+          "line": 15,
+          "text": "*WorkBuddy Bench IS NOT INTENDED FOR USE WITHIN THE EUROPEAN UNION.*"
+        },
+        {
+          "line": 26,
+          "text": "\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License."
+        },
+        {
+          "line": 58,
+          "text": "6. Trademarks. This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file."
+        },
+        {
+          "line": 60,
+          "text": "7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License."
+        },
+        {
+          "line": 62,
+          "text": "8. Limitation of Liability. In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages."
+        }
+      ]
+    }
+  ]
+}
