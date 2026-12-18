@@ -1,0 +1,26 @@
+{
+  "run_id": 50413476033,
+  "job_id": 155545483948,
+  "source_commit": "d33377bb9719b486d7fdd400bce0401a2818e7f9",
+  "result": "success",
+  "evidence": [
+    "2026-12-18T23:51:10.4781764Z Local demo: 2 tasks completed; 0 failed. /tmp/zt-demo/demo.json",
+    "2026-12-18T23:51:32.3050107Z 70 passed, 73 subtests passed in 17.04s",
+    "2026-12-18T23:51:32.8604103Z (node:3725) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities."
+  ],
+  "artifact": {
+    "id": 17278306517,
+    "digest": "sha256:fa314dde49779f9ff22545ca5ffb1d8d3c9bff2dbdf2baba10500b03cd871c91"
+  },
+  "extraction": {
+    "commit": "9213d1e026947f27e1526cb3f1f53a38907419ab",
+    "verified_blobs": 133
+  },
+  "limitations": [
+    "7 audiovisual assets metadata only",
+    "not exhaustive line-by-line security audit",
+    "live model providers not tested",
+    "private master document not updated"
+  ],
+  "status": "deterministic validation complete; production integration not authorized"
+}
