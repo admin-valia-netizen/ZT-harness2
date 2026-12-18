@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "source_tree": "6868817518876de8fd170c6a8354daca273b6191",
+  "source": "admin-valia-netizen/ZT-harness2",
+  "branch": "develop-zt-harness2",
+  "authorization": "Extraer componentes reutilizables y crear rama de desarrollo separada",
+  "status": "static_selection_only",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+    },
+    {
+      "path": "harness2/__init__.py",
+      "git_blob_sha": "e2bf767dbe010e23fd18e416ea21f438b1a1fc93"
+    },
+    {
+      "path": "harness2/cli/__init__.py",
+      "git_blob_sha": "3c22791bce99b5be50410877a25d0be02709a896"
+    },
+    {
+      "path": "harness2/cli/demo.py",
+      "git_blob_sha": "2d957dba34890d76f5cf41cf5e31e4ebe79b6771"
+    },
+    {
+      "path": "harness2/config.py",
+      "git_blob_sha": "3228888f7d73d81a576997bcc1ca28ef06869d7e"
+    },
+    {
+      "path": "harness2/core/__init__.py",
+      "git_blob_sha": "d59d80d5c6ccb02d7d224fce5435fe4d928125c8"
+    },
+    {
+      "path": "harness2/core/context.py",
+      "git_blob_sha": "72f2868b06c13e30c031cb91c0f04dcd80293ec9"
+    },
+    {
+      "path": "harness2/core/judge.py",
+      "git_blob_sha": "37ad093845489df7f7685b5a97faf076ef1aab9b"
+    },
+    {
+      "path": "harness2/core/ledger.py",
+      "git_blob_sha": "319a6697758d05294dab9f42e8f8700759d7e6f6"
+    },
+    {
+      "path": "harness2/core/library.py",
+      "git_blob_sha": "39e50684b4044e483a3c16a447958044d4b5e6de"
+    },
+    {
+      "path": "harness2/core/prompts.py",
+      "git_blob_sha": "9ccacf23b64ac15b06a1939f26224960f56d757c"
+    },
+    {
+      "path": "harness2/core/proposer.py",
+      "git_blob_sha": "0652863b345f163eadc60c3ec79c5284f551b516"
+    },
+    {
+      "path": "harness2/core/recursion.py",
+      "git_blob_sha": "0afe2140db2d5d1df4597a86832526d4ad680e90"
+    },
+    {
+      "path": "harness2/core/report.py",
+      "git_blob_sha": "b7ecf6e42a1061218b0eb8cde9c441c136e28e72"
+    },
+    {
+      "path": "harness2/core/runmark.py",
+      "git_blob_sha": "afa1287ba597631ac4a7bb99e985ed19d18c04b4"
+    },
+    {
+      "path": "harness2/core/schedule.py",
+      "git_blob_sha": "293767e9e3c1d6bd81fd59a66988c9025bf3c2d8"
+    },
+    {
+      "path": "harness2/core/selection.py",
+      "git_blob_sha": "2cf04f50e35fd82d7abaea279a83b4a7eb4c2193"
+    },
+    {
+      "path": "harness2/core/spec.py",
+      "git_blob_sha": "e58d14852490b2d4ae3aa6da1c1c796e3e961b48"
+    },
+    {
+      "path": "harness2/core/tree.py",
+      "git_blob_sha": "c9bf1341226aac448f6ec82038cb6d3896799412"
+    },
+    {
+      "path": "harness2/demo.py",
+      "git_blob_sha": "befb05a4c5d5d5a8e8dd16143ea0759ca1fc3ff6"
+    },
+    {
+      "path": "harness2/substrate/__init__.py",
+      "git_blob_sha": "3fa7f651352570390e081742a555549f74c40c9b"
+    },
+    {
+      "path": "harness2/substrate/base.py",
+      "git_blob_sha": "19ef1dac7c07e1788e1a99fbdd1e7b833da44a41"
+    },
+    {
+      "path": "harness2/substrate/codex.py",
+      "git_blob_sha": "e7b58f9cdb2a570927c114ff825f818584e612da"
+    },
+    {
+      "path": "harness2/substrate/opencode.py",
+      "git_blob_sha": "02a02c6a3c507d9ab86994e860500934949dfd68"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_blob_sha": "d5892bea7cfd1d2a6d509b057a9cb6a66d6901ae"
+    }
+  ],
+  "roles": {
+    "recursion": "refinamiento",
+    "library": "experiencias por dominio; no archivo inmutable",
+    "ledger": "presupuesto y duplicados; no registro maestro",
+    "schedule": "ejecucion y reanudacion",
+    "selection": "seleccion y reflexion",
+    "context": "evidencias",
+    "spec": "adaptador de tareas"
+  },
+  "pending": [
+    "prueba local original",
+    "adaptador VERA",
+    "persistencia historica externa"
+  ],
+  "originals_modified": false
+}
